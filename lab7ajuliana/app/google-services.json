@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "339803990558",
+    "project_id": "lab7a-juliana",
+    "storage_bucket": "lab7a-juliana.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:339803990558:android:05ead4894d1ea13e571c0f",
+        "android_client_info": {
+          "package_name": "com.example.lab7a_juliana"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwX7P5qNLhenWLIlM5cZOZQ-VosZ-Ekc0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
